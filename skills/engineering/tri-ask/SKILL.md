@@ -123,6 +123,10 @@ Two model-invoked references that run *beneath* the other skills — each the si
 - **`tri-handoff`** — When a thread is full or you need to branch off, this compacts the conversation into a markdown file. You don't continue in place — you open a **new session and reference that file** to carry the context across. It's the bridge between context windows and between IPD stages.
 - **`compact`** (built-in) — Stay in the same conversation, letting earlier turns be summarized. Use at intentional breaks between phases. Don't compact mid-phase — the agent can lose its way. tri-handoff forks; compact continues.
 
+## 经营维护（CEOChiefOfStaff 专属）
+
+- **`tri-weekly-shift`** — 周工作平面迁移规划 skill（小贾专用）。标准化：读当前周 OP → 算 carry-over（done/active/frozen + 4w/8w 预警）→ 产出迁移计划 JSON → 交 weekly_plane_shift CLI。完整 ADE 五段闭环的第②段（agent plan skill）。周末 cron 触发后由小贾执行规划。
+
 ## Standalone
 
 Off the main flow entirely.
