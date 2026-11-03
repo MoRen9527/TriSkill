@@ -22,7 +22,7 @@ disable-model-invocation: true
 
 ## 证据引用要求
 
-- 每项终裁依据必须带 `evidence_ref`（仓库相对路径＋行/段落锚，真实可回指）——覆盖分引用 Score CLI 输出、语义分引用 tri-fade-score 输出、对卷引用 hash 记录。
+- 每项终裁依据必须带 `evidence_ref`（仓库相对路径＋行/段落锚，真实可回指）——覆盖分引用 Score CLI 输出、语义分引用 tri-fade011-score 输出、对卷引用 hash 记录。
 - 无证据引用的裁决=违规裁决（不得出终态）。
 
 ## 不得覆盖 CLI 证据红线（spec L158）
@@ -39,7 +39,7 @@ disable-model-invocation: true
 
 ```json
 {
-  "schema": "tri-fade-close/v1.0",
+  "schema": "tri-fade011-close/v1.0",
   "run_id": "<run 标识>",
   "verdict": "APPROVED|FROZEN|ESCALATED|RETRY",
   "gate_check": { "score_total": 0.0, "threshold": 90, "required_all_passed": true, "hash_match": true },

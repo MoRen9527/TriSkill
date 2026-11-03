@@ -45,7 +45,7 @@ disable-model-invocation: true
 
 ```json
 {
-  "schema": "tri-fade-score/v1.0",
+  "schema": "tri-fade011-score/v1.0",
   "run_id": "<run 标识>",
   "question_id": "<题号>",
   "required": true,
