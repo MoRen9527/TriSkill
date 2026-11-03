@@ -19,6 +19,8 @@ TriSkill 是基础设施层模块，不为特定业务角色服务，而是为�
 | tri-code-review | CTO | VERIFY-INTEGRATION |
 | tri-diagnosing-bugs | CTO (via TriTest 模块) | REDTEAM, QA |
 | tri-teach | RAndDTrainer | 培训 |
+| tri-fade011-score | CEOChiefOfStaff ＋ ChiefAdministrativeOfficer（S1 双席评分） | FADE ⑧ Score Skill |
+| tri-fade011-close | FADE 裁决席（首 run=COS+CAO 双席） | FADE ⑨ Close Skill |
 
 > **注意：** TriDev / TriTest / TriDeployment 是模块不是角色。当前在岗角色仅 CEO / CEOChiefOfStaff / CPO / CTO，下游 CODING→DELIVERY 全部由 CTO 承担。
 

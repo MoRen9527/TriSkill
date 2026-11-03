@@ -1,6 +1,6 @@
 ---
-name: tri-fade-close
-description: FADE 终裁规程 skill——Close Skill 段（⑨）评分裁决规程。四态判据＋证据引用要求＋不得覆盖 CLI 证据红线＋四态输出 schema。先裁后写时序的前半：本 skill 出裁决，Close CLI 后写终态落账。规程载体非自动化引擎；终裁判断由裁决席作出，本 skill 管口径一致与可审计。首 run a 彩排（2026-11-03）即本 skill 首验。
+name: tri-fade011-close
+description: FADE-011（跨模块 docs 自动关联维护）实例终裁规程 skill——Close Skill 段（⑨）评分裁决规程。四态判据＋证据引用要求＋不得覆盖 CLI 证据红线＋四态输出 schema。先裁后写时序的前半：本 skill 出裁决，Close CLI 后写终态落账。规程载体非自动化引擎；终裁判断由裁决席作出，本 skill 管口径一致与可审计。首 run a 彩排（2026-11-03）即本 skill 首验。
 disable-model-invocation: true
 ---
 

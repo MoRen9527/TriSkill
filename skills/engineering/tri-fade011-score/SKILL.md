@@ -1,6 +1,6 @@
 ---
-name: tri-fade-score
-description: FADE 评分规程 skill——Score Skill 段（⑧）语义逐项打分规程。三维语义评分定义＋COS+CAO 双席评分流程＋required/omission 规则＋evidence_ref 证据指针格式＋输出 schema。与 Score CLI（⑦覆盖分）两段合成，本 skill 管语义分；规程载体非自动化引擎，语义判断仍由双席人工作出。首 run a 彩排（2026-11-03）即本 skill 首验。
+name: tri-fade011-score
+description: FADE-011（跨模块 docs 自动关联维护）实例评分规程 skill——Score Skill 段（⑧）语义逐项打分规程。三维语义评分定义＋COS+CAO 双席评分流程＋required/omission 规则＋evidence_ref 证据指针格式＋输出 schema。与 Score CLI（⑦覆盖分）两段合成，本 skill 管语义分；规程载体非自动化引擎，语义判断仍由双席人工作出。首 run a 彩排（2026-11-03）即本 skill 首验。
 disable-model-invocation: true
 ---
 
