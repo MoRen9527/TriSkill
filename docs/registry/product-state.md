@@ -80,3 +80,33 @@
 | Wave 3C 自有 skill | ✅ CTO 完成（tri-triage / tri-improve-codebase-architecture，共 5 文件） |
 | Wave 3D 自有 skill | ✅ 完成（tri-writing-great-skills SKILL.md + GLOSSARY.md，25KB 术语表）；tri-setup 延期 |
 | 跨 Runtime 适配 | ⏳ 依赖 TriMC Phase 2 |
+
+## DEM-046 · IPD 十段 skill 挑选（2026-12-18 批·发布管线挑选清单）
+
+- **性质**: CEO 立项令（02:27:11·池录 63f00e0cf）→ 项①清单卷 bd6434ad8（COO 领项·25 全遍历留痕 19+6）→ G1 门宣告达（COS 代批授权形 02:52）→ COO 窗令转达（06:37）——挑选状态在此落位为发布管线挑选清单（registry 正位）
+- **挑选判据**: 项①卷件二表挑选状态列+IPD 十段规格表⑤列（源=coo-item1-skill-spec-20261218.md@bd6434ad8·照录形）
+
+### IPD 十段 × 挑选 skill 映射（⑤列正形）
+
+| # | IPD 阶段 | 挑选 skill |
+|---|---|---|
+| 1 | DISCOVERY | tri-grill-me |
+| 2 | INTELLIGENCE | tri-grill-docs（+M 面现役收编条款·CEO 02:30:05） |
+| 3 | DESIGNING | tri-to-spec · tri-codebase-design · tri-domain-modeling · tri-prototype · tri-improve-codebase-architecture · tri-wayfinder |
+| 4 | CODING | tri-implement · tri-tdd · tri-to-tickets |
+| 5 | VERIFY-INTEGRATION | tri-code-review |
+| 6 | REDTEAM | tri-diagnosing-bugs |
+| 7 | QA | tri-tdd |
+| 8 | DEPLOYMENT | （现役无专 skill·如实注候形） |
+| 9 | ASSURANCE | （现役无专 skill·如实注候形） |
+| 10 | DELIVERY | （现役无专 skill·如实注候形） |
+
+- **横切全段**: tri-ask（总路由）· tri-research · tri-triage · tri-handoff（阶段桥）· tri-teach · tri-writing-great-skills（作者面）· tri-d-lookup（纪律前置）
+- **FADE-011 族**（非十段直映）: tri-fade011-plan · tri-fade011-score · tri-fade011-close
+- **周面**: tri-weekly-shift（COS 专用）
+
+### 挑选状态全表（25 全遍历）
+
+- **挑（24）**: engineering 19 全数（tri-ask · tri-code-review · tri-codebase-design · tri-d-lookup · tri-diagnosing-bugs · tri-domain-modeling · tri-fade011-close · tri-fade011-plan · tri-fade011-score · tri-grill-docs · tri-implement · tri-improve-codebase-architecture · tri-prototype · tri-tdd · tri-to-spec · tri-to-tickets · tri-triage · tri-wayfinder · tri-weekly-shift）+ productivity 5（tri-grill-me · tri-handoff · tri-research · tri-teach · tri-writing-great-skills）
+- **不挑（1）**: grilling——用户直连面（非席用·stress-test 原语被 grill 类 skill 内部消费·不出发布拷贝）
+- **发布面注**: 挑选≠各段即时启用——发布拷贝=宿主可用面落位（落位≠生效雷钉）；各段启用随 IPD 实例化推进（候批面裁量）
